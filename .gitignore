@@ -1,0 +1,17 @@
+# Secrets and local data - never commit
+.env
+*.env
+mySqlRootPass.txt
+*.sql
+
+# Local environment and generated files
+venv/
+static/
+media/
+__pycache__/
+*.pyc
+
+# Backups and local tooling
+*.bak
+*.zip
+.claude/
