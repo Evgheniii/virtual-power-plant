@@ -15,3 +15,14 @@ __pycache__/
 *.bak
 *.zip
 .claude/
+
+# Python
+__pycache__/
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Local FlexMeasures configuration (holds the secret key and passwords)
+flexmeasures.cfg
+*.log

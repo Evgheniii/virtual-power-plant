@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flexmeasures-vpp"
+version = "0.1.0"
+description = "FlexMeasures plugin: a virtual power plant of electric boilers for Moldova and Romania"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "flexmeasures>=1.2",
+    "paho-mqtt>=2.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["flexmeasures_vpp"]

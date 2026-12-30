@@ -1,0 +1,16 @@
+# Copy to ~/.flexmeasures.cfg (or <venv>/var/flexmeasures-instance/flexmeasures.cfg) and fill in.
+# Never commit the real file: it holds the secret key and passwords.
+
+SQLALCHEMY_DATABASE_URI = "postgresql://vpp:CHANGE-ME@localhost/vpp"
+SECRET_KEY = "CHANGE-ME-to-a-long-random-string"
+FLEXMEASURES_PLUGINS = ["flexmeasures_vpp"]
+
+# Redis, for FlexMeasures' job queues (not needed for the commands below)
+FLEXMEASURES_REDIS_URL = "localhost"
+
+# The MQTT broker that zigbee2mqtt and the ESP32 tank sensors publish to.
+# These four can also be given as environment variables of the same name.
+VPP_MQTT_HOST = "localhost"
+VPP_MQTT_PORT = 1883
+VPP_MQTT_USER = ""
+VPP_MQTT_PASSWORD = ""
